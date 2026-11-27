@@ -1,0 +1,19 @@
+name: tug
+description: "Bozkırdan Cihana (From Steppe to Empire). 2D şerit savaş oyunu (web + Android)."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.30.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
